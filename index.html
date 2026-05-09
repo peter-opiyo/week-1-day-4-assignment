@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Peter Opiyo | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- This checkbox and label create a CSS-only dark and light theme toggle without JavaScript. -->
+  <input type="checkbox" id="theme-toggle" class="theme-checkbox" aria-label="Toggle dark mode">
+
+  <div class="page">
+    <header class="site-header">
+      <nav class="navbar" aria-label="Main navigation">
+        <a href="#home" class="logo">Peter Opiyo</a>
+
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <label for="theme-toggle" class="theme-switch" title="Toggle dark or light theme">
+          <span class="switch-circle"></span>
+          <span class="switch-text">Theme</span>
+        </label>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero section">
+        <div class="hero-content">
+          <p class="eyebrow">Junior Software Engineer Portfolio</p>
+          <h1>Building smart digital solutions for businesses in Kenya.</h1>
+          <p>
+            I am learning software engineering and combining it with my background in operations,
+            IT, and business systems to build practical websites, POS systems, ERP tools, and CRM solutions.
+          </p>
+          <a href="#projects" class="primary-button">View My Projects</a>
+        </div>
+      </section>
+
+      <section id="about" class="section about-section">
+        <div class="section-heading">
+          <p class="eyebrow">About Me</p>
+          <h2>Who I Am</h2>
+        </div>
+        <div class="about-grid">
+          <div class="profile-card">
+            <img src="https://picsum.photos/400/400?random=40" alt="Professional portfolio placeholder image">
+          </div>
+          <div class="about-text">
+            <p>
+              I am Peter Opiyo, an aspiring software engineer with a strong background in digital operations,
+              marketing systems, business analysis, and workflow improvement. My goal is to build practical
+              digital tools that solve real business problems.
+            </p>
+            <p>
+              I am especially interested in systems for small businesses, garages, restaurants, training centres,
+              and service companies that need better ways to manage clients, sales, stock, staff, and reporting.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- This skills section uses pure CSS progress bars with animations to show each skill percentage clearly. -->
+      <section id="skills" class="section skills-section">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2>Technical and Soft Skills</h2>
+          <p>These are the skills I am building as I grow into software engineering.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skills-card">
+            <h3>Technical Skills</h3>
+
+            <div class="skill">
+              <div class="skill-label"><span>HTML</span><span>90%</span></div>
+              <div class="progress"><div class="progress-bar html">90%</div></div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-label"><span>CSS</span><span>75%</span></div>
+              <div class="progress"><div class="progress-bar css">75%</div></div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-label"><span>JavaScript</span><span>20%</span></div>
+              <div class="progress"><div class="progress-bar javascript">20%</div></div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-label"><span>Git</span><span>40%</span></div>
+              <div class="progress"><div class="progress-bar git">40%</div></div>
+            </div>
+          </article>
+
+          <article class="skills-card">
+            <h3>Soft Skills</h3>
+
+            <div class="skill">
+              <div class="skill-label"><span>Communication</span><span>85%</span></div>
+              <div class="progress"><div class="progress-bar communication">85%</div></div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-label"><span>Problem Solving</span><span>70%</span></div>
+              <div class="progress"><div class="progress-bar problem-solving">70%</div></div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-label"><span>Teamwork</span><span>80%</span></div>
+              <div class="progress"><div class="progress-bar teamwork">80%</div></div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-label"><span>Time Management</span><span>65%</span></div>
+              <div class="progress"><div class="progress-bar time-management">65%</div></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects-section">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2>Featured Portfolio Projects</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <h3>SmartMech Garage Portfolio</h3>
+            <p>A responsive business portfolio for a Tuk Tuk garage and training centre in Mombasa.</p>
+          </article>
+          <article class="project-card">
+            <h3>Bar and Restaurant POS</h3>
+            <p>A system concept for managing products, stock, branches, sales, and reporting.</p>
+          </article>
+          <article class="project-card">
+            <h3>Business Card Website</h3>
+            <p>A professional digital business card built with semantic HTML and styled with CSS.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s Build Something Useful</h2>
+          <p>Reach out for web development, POS systems, ERP systems, CRM systems, or digital business tools.</p>
+        </div>
+
+        <div class="contact-card">
+          <p><strong>Email:</strong> <a href="mailto:peter@example.com">peteropiyo8@gmail.com</a></p>
+          <p><strong>Phone:</strong> <a href="tel:+254700000000">+254 716 859 918</a></p>
+          <p><strong>Location:</strong> Mombasa, Kenya</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2026 Peter Opiyo. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com/" target="_blank" rel="noopener">https://github.com/peter-opiyo</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">https://www.linkedin.com/in/peter-o-opiyo/</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
