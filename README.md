@@ -27,20 +27,14 @@ This project is a responsive personal portfolio enhanced with CSS progress bars,
 
 ## Screenshots
 
-Add your screenshots here after testing:
-
 ### Desktop View
 
-![Desktop Screenshot](screenshots/desktop.png)
+![Portfolio Desktop Screenshot](screenshots/portfolio-desktop.png)
 
 ### Tablet View
 
-![Tablet Screenshot](screenshots/tablet.png)
+![Portfolio Tablet Screenshot](screenshots/portfolio-tablet.png)
 
 ### Mobile View
 
-![Mobile Screenshot](screenshots/mobile.png)
-
-## Deployment
-
-This project should be deployed using GitHub Pages.
+![Portfolio Mobile Screenshot](screenshots/portfolio-mobile.png)
